@@ -1,0 +1,12 @@
+{
+    "browser": "edge",
+    "threads": 5,
+    "censor": true,
+    "nopecha": {
+        "api_key": "",
+        "random_nopecha_keys": true,
+        "extension_solver": true,
+        "use_proxy_extension": false,
+        "req_solver": false
+    }
+}
