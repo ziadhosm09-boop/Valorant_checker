@@ -2,6 +2,18 @@
 
 A fast, multithreaded Riot Games (Valorant & League of Legends) Account Checker built with `curl_cffi` for impersonating Chrome TLS fingerprints and hCaptcha solver support.
 
+## 💬 Contact & Support / للتواصل والدعم
+
+[![Discord User](https://img.shields.io/badge/Discord-owomario-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jfp6RBURvC)
+[![Telegram](https://img.shields.io/badge/Telegram-@owo__mario-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/owo_mario)
+[![Discord Server](https://img.shields.io/badge/Discord_Server-Join_Community-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jfp6RBURvC)
+
+- 🎮 **Discord User**: `owomario`
+- ✈️ **Telegram**: [@owo_mario](https://t.me/owo_mario)
+- 🌐 **Discord Server**: [Join Community Server](https://discord.gg/jfp6RBURvC)
+
+---
+
 ## 🚀 Features
 - **TLS Impersonation**: High request success rate using Chrome TLS fingerprints.
 - **Multithreaded**: Supports checking multiple accounts simultaneously.
